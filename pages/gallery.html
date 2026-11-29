@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="Nurul Fitri Natasha Binti Abdul Aziz">
+<title>Gallery | FITRII Portfolio</title>
+	<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+	<link rel="stylesheet" href="../css/style.css">
+	<!-- Internal CSS: uniform tile sizes for photos and videos -->
+	<style>
+		/* moving strips (marquee): every item is 205 x 205 */
+		.marquee .track > *{flex:0 0 205px!important;width:205px!important;height:205px!important;object-fit:cover!important;border-radius:8px;border:3px solid #fff;background:#14132b;display:block}
+		.marquee .track > .contain{object-fit:contain!important;padding:6px}
+		/* full gallery grids: every item is a square */
+		.grid img,.grid video{width:100%!important;aspect-ratio:1/1!important;height:auto!important;object-fit:cover!important;border-radius:6px;display:block;background:#14132b}
+		.grid .contain{object-fit:contain!important;padding:8px}
+		.grid figcaption{margin-top:6px;font-size:.85rem}
+	</style>
+</head>
+<body>
+	<div class="statusbar"><span><i class="dot"></i>STATUS :: ONLINE</span><span>MALAYSIA &middot; <span id="sbclock">--:--:--</span></span><span>IMD318 // 2026</span></div>
+<!-- Consistent navigation bar on every page -->
+<header class="topbar"><a class="logo" href="../index.html">FITRII</a><nav aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="biodata.html">Biodata</a></li><li><a href="education.html">Education</a></li><li><a href="experience.html">Experience</a></li><li><a href="skills.html">Skills</a></li><li><a href="projects.html">Projects</a></li><li><a href="family.html">Family</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="achievements.html">Achievements</a></li></ul></nav></header>
+<main id="top">
+
+<!-- ============ MOVING STRIPS ============ -->
+<section class="darkbox"><h1>My Gallery !!</h1><p>Hover over the moving photos to pause them.</p>
+
+<!-- Strip 1: personal videos + friends -->
+<div class="marquee" role="region" aria-label="Moving personal strip"><div class="track ">
+<video aria-label="Me, being me video" muted autoplay loop playsinline preload="auto"><source src="../video/personal1.mp4" type="video/mp4"></video>
+<video aria-label="Family moment video" muted autoplay loop playsinline preload="auto"><source src="../video/personal2.mp4" type="video/mp4"></video>
+<video aria-label="Gaming mode video" muted autoplay loop playsinline preload="auto"><source src="../video/personal3.mp4" type="video/mp4"></video>
+<img src="../images/friends1.jpg" alt="Friends photo 1">
+<img src="../images/friends2.jpg" alt="Friends photo 2">
+<!-- Duplicate set for a seamless loop (do not remove) -->
+<video aria-hidden="true" muted autoplay loop playsinline preload="auto"><source src="../video/personal1.mp4" type="video/mp4"></video>
+<video aria-hidden="true" muted autoplay loop playsinline preload="auto"><source src="../video/personal2.mp4" type="video/mp4"></video>
+<video aria-hidden="true" muted autoplay loop playsinline preload="auto"><source src="../video/personal3.mp4" type="video/mp4"></video>
+<img src="../images/friends1.jpg" alt="" aria-hidden="true">
+<img src="../images/friends2.jpg" alt="" aria-hidden="true">
+</div></div>
+
+<!-- Strip 2: projects + friends -->
+<div class="marquee" role="region" aria-label="Moving project strip"><div class="track rev">
+<img class="contain" src="../images/project1.png" alt="Serene Central Hub logo">
+<img src="../images/project2.jpg" alt="Land office records support">
+<img src="../images/project3-infographic.jpg" alt="Infographic: The Benefits of Exercise">
+<img src="../images/project3-magazine.jpg" alt="E-magazine cover: Cultured in Malaysia">
+<img src="../images/friends1.jpg" alt="Friends photo">
+<img src="../images/friends2.jpg" alt="Family photo">
+<!-- Duplicate set for a seamless loop (do not remove) -->
+<img class="contain" src="../images/project1.png" alt="" aria-hidden="true">
+<img src="../images/project2.jpg" alt="" aria-hidden="true">
+<img src="../images/project3-infographic.jpg" alt="" aria-hidden="true">
+<img src="../images/project3-magazine.jpg" alt="" aria-hidden="true">
+<img src="../images/friends1.jpg" alt="" aria-hidden="true">
+<img src="../images/friends2.jpg" alt="" aria-hidden="true">
+</div></div>
+</section>
+
+<!-- ============ FULL GALLERY ============ -->
+<section class="darkbox"><h2>Full gallery</h2>
+<p><a href="#personal">Personal</a> | <a href="#friends">Friends and family</a> | <a href="#projectsg">Projects</a></p>
+
+<h3 id="personal">Personal</h3>
+<div class="grid">
+<figure>
+  <video controls preload="metadata"><source src="../video/personal1.mp4#t=0.5" type="video/mp4">Your browser does not support video.</video>
+  <figcaption>Me, being me</figcaption>
+</figure>
+<figure>
+  <video controls preload="metadata"><source src="../video/personal2.mp4#t=0.5" type="video/mp4">Your browser does not support video.</video>
+  <figcaption>Family moment video</figcaption>
+</figure>
+<figure>
+  <video controls preload="metadata"><source src="../video/personal3.mp4#t=0.5" type="video/mp4">Your browser does not support video.</video>
+  <figcaption>Gaming mode</figcaption>
+</figure>
+</div>
+
+<h3 id="friends">Friends and family</h3>
+<div class="grid">
+<figure><a href="../images/friends1.jpg"><img src="../images/friends1.jpg" alt="With my friends"></a><figcaption>With my friends</figcaption></figure>
+<figure><a href="../images/friends2.jpg"><img src="../images/friends2.jpg" alt="Family time"></a><figcaption>Family time</figcaption></figure>
+</div>
+
+<h3 id="projectsg">Projects</h3>
+<div class="grid">
+<figure><a href="../images/project1.png"><img class="contain" src="../images/project1.png" alt="Serene Central Hub logo"></a><figcaption>Serene Central Hub</figcaption></figure>
+<figure><a href="../images/project2.jpg"><img src="../images/project2.jpg" alt="Land office records support"></a><figcaption>Land Office Records Support</figcaption></figure>
+<figure><a href="../images/project3-infographic.jpg"><img src="../images/project3-infographic.jpg" alt="Infographic: The Benefits of Exercise"></a><figcaption>Infographic: The Benefits of Exercise</figcaption></figure>
+<figure><a href="../images/project3-magazine.jpg"><img src="../images/project3-magazine.jpg" alt="E-magazine cover: Cultured in Malaysia"></a><figcaption>E-Magazine: Cultured in Malaysia</figcaption></figure>
+</div>
+</section>
+
+</main>
+<footer>
+<p>This website is the original work of Nurul Fitri Natasha Binti Abdul Aziz for IMD318, UiTM Segamat. All content is owned by the author.</p>
+<p>Created: 19 November 2026 | Last updated: 27 November 2026 | Contact: <a href="mailto:ashaaziz05@gmail.com">ashaaziz05@gmail.com</a></p>
+<p><a href="#top">Back to top</a></p>
+</footer>
+<script src="../js/script.js"></script>
+</body>
+</html>

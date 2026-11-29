@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="Nurul Fitri Natasha Binti Abdul Aziz">
+<title>Education | FITRII Portfolio</title>
+	<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+	<link rel="stylesheet" href="../css/style.css">
+	<!-- Internal CSS: landscape photos + lightbox -->
+	<style>
+		.school .story{font-size:.9rem;margin:6px 0}
+		.school .pics{display:flex;flex-wrap:wrap;gap:14px;margin:12px 0}
+		.school .pics a{display:block;cursor:zoom-in}
+		.school .pics img{width:260px;height:195px;object-fit:contain;background:#14132b;border-radius:8px;border:3px solid #c9cbe6;display:block;transition:transform .25s}
+		.school .pics a:hover img{transform:scale(1.04)}
+		#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;padding:20px;z-index:100000;cursor:zoom-out}
+		#lb.open{display:flex}
+		#lb img{max-width:100%;max-height:90vh;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+		#lb button{position:absolute;top:14px;right:20px;background:none;border:none;color:#fff;font-size:2.4rem;line-height:1;cursor:pointer}
+		@media(max-width:700px){.school .pics{justify-content:center}.school .pics img{width:100%;max-width:300px;height:auto;aspect-ratio:4/3}}
+	</style>
+</head>
+<body>
+	<div class="statusbar"><span><i class="dot"></i>STATUS :: ONLINE</span><span>MALAYSIA &middot; <span id="sbclock">--:--:--</span></span><span>IMD318 // 2026</span></div>
+<!-- Consistent navigation bar on every page -->
+<header class="topbar"><a class="logo" href="../index.html">FITRII</a><nav aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="biodata.html">Biodata</a></li><li><a href="education.html" class=active>Education</a></li><li><a href="experience.html">Experience</a></li><li><a href="skills.html">Skills</a></li><li><a href="projects.html">Projects</a></li><li><a href="family.html">Family</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="achievements.html">Achievements</a></li></ul></nav></header>
+<main id="top">
+<section class="darkbox"><h1>Education</h1><p>Click any school logo to open its location on Google Maps. Click any photo to view it bigger.</p>
+
+<!-- Primary school -->
+<div class="school"><a class="logoslot" href="https://www.google.com/maps/search/?api=1&query=Sekolah+Sri+Labis+Johor" target="_blank" rel="noopener" title="Click to open Sekolah Sri Labis on Google Maps"><img src="../images/logo-primary.png" alt="Sekolah Sri Labis logo"></a><div>
+<h3>Sekolah Sri Labis</h3>
+<p>Primary school, 2012 - 2017</p>
+<p class="story">Primary school is where my love for sports began. I was an active school athlete, joining sports day events and training with my teammates after class. Running and competing taught me discipline, teamwork and how to keep going even when I did not win.</p>
+<div class="pics">
+<a href="../images/primary1.jpeg" title="Click to enlarge"><img src="../images/primary1.jpeg" alt="Me during primary school"></a>
+<a href="../images/primary2.jpeg" title="Click to enlarge"><img src="../images/primary2.jpeg" alt="Me as a primary school athlete"></a>
+</div>
+<a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Sekolah+Sri+Labis+Johor" target="_blank" rel="noopener">View location on map</a></div></div>
+
+<!-- Religious school 1 (Darjah 1 - 5) -->
+<div class="school"><a class="logoslot" href="https://www.google.com/maps/search/?api=1&query=Sekolah+Agama+Perumahan+Awam+Labis+Johor" target="_blank" rel="noopener" title="Click to open Sekolah Agama Perumahan Awam Labis on Google Maps"><img src="../images/logo-sapa.jpeg" alt="Sekolah Agama Perumahan Awam Labis logo"></a><div>
+<h3>Sekolah Agama Perumahan Awam Labis</h3>
+<p>Religious primary school, Darjah 1 - 5</p>
+<p class="story">Alongside my normal school, I attended religious school in the afternoon from Darjah 1 to Darjah 5. This is where I learned to read the Quran, the basics of Islamic knowledge and good manners. It taught me discipline and gave me strong values that I still carry with me today.</p>
+<a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Sekolah+Agama+Perumahan+Awam+Labis+Johor" target="_blank" rel="noopener">View location on map</a></div></div>
+
+<!-- Religious school 2 (Darjah 6 - Darjah Khas) -->
+<div class="school"><a class="logoslot" href="https://www.google.com/maps/search/?api=1&query=Sekolah+Agama+Labis+Johor" target="_blank" rel="noopener" title="Click to open Sekolah Agama Labis on Google Maps"><img src="../images/logo-sal.jpeg" alt="Sekolah Agama Labis logo"></a><div>
+<h3>Sekolah Agama Labis</h3>
+<p>Religious school, Darjah 6 - Darjah Khas</p>
+<p class="story">I continued my religious studies at Sekolah Agama Labis from Darjah 6 until Darjah Khas. I deepened my understanding of Islamic knowledge while balancing it with my normal school, which taught me responsibility, time management and perseverance.</p>
+<a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Sekolah+Agama+Labis+Johor" target="_blank" rel="noopener">View location on map</a></div></div>
+
+<!-- Secondary school -->
+<div class="school"><a class="logoslot" href="https://www.google.com/maps/search/?api=1&query=Sekolah+Menengah+Kebangsaan+Labis+Johor" target="_blank" rel="noopener" title="Click to open SMK Labis on Google Maps"><img src="../images/logo-secondary.png" alt="SMK Labis logo"></a><div>
+<h3>SMK Labis</h3>
+<p>Secondary school, 2018 - 2022. SPM: 5A</p>
+<p class="story">In secondary school I grew from a keen athlete into my school's <b>Olahragawati</b> (Female Athlete). Balancing training, studies and SPM was not easy, but it taught me time management, leadership and resilience, and I finished SPM with 5A.</p>
+<div class="pics">
+<a href="../images/secondary1.jpeg" title="Click to enlarge"><img src="../images/secondary1.jpeg" alt="Me during secondary school"></a>
+<a href="../images/secondary2.jpeg" title="Click to enlarge"><img src="../images/secondary2.jpeg" alt="Me as school Olahragawati"></a>
+</div>
+<a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Sekolah+Menengah+Kebangsaan+Labis+Johor" target="_blank" rel="noopener">View location on map</a></div></div>
+
+<!-- University -->
+<div class="school"><a class="logoslot" href="https://www.google.com/maps/search/?api=1&query=UiTM+Segamat+Johor" target="_blank" rel="noopener" title="Click to open UiTM Segamat on Google Maps"><img src="../images/logo-uitm.png" alt="UiTM logo"></a><div>
+<h3>UiTM Segamat</h3>
+<p>Diploma in Information Science, 2024 - 2027</p>
+<p class="story">UiTM Segamat is where I gained new knowledge and discovered what I am capable of. I learned many new skills in Information Science, from organising information to building my first websites. More than that, I made friends who became like family, and working together on group assignments taught me the value of teamwork, communication and supporting each other. These friendships and experiences made my university journey truly memorable.</p>
+<div class="pics">
+<a href="../images/uitm1.jpeg" title="Click to enlarge"><img src="../images/uitm1.jpeg" alt="Me at UiTM Segamat"></a>
+<a href="../images/uitm2.jpeg" title="Click to enlarge"><img src="../images/uitm2.jpeg" alt="Me with my friends at UiTM"></a>
+</div>
+<a class="maplink" href="https://www.google.com/maps/search/?api=1&query=UiTM+Segamat+Johor" target="_blank" rel="noopener">View location on map</a></div></div>
+
+<table><caption>Education Timeline</caption>
+<tr><th>Level</th><th>School</th><th>Year</th><th>Result</th></tr>
+<tr><td>Primary</td><td>Sekolah Sri Labis</td><td>2012 - 2017</td><td>-</td></tr>
+<tr><td rowspan="2">Religious</td><td>Sekolah Agama Perumahan Awam Labis</td><td>Darjah 1 - 5</td><td>UPKK: 7A 1B</td></tr>
+<tr><td>Sekolah Agama Labis</td><td>Darjah 6 - Darjah Khas</td><td>SDKA: PANGKAT 2</td></tr>
+<tr><td>Secondary</td><td>SMK Labis</td><td>2018 - 2022</td><td>SPM: 5A</td></tr>
+<tr><td rowspan="2">University</td><td colspan="3">Universiti Teknologi MARA (UiTM), Segamat Campus</td></tr>
+<tr><td>Diploma in Information Science</td><td>2024 - 2027</td><td>Expected graduation: 2027</td></tr></table>
+
+<h2>Steps so far</h2><ol class="steps"><li>Primary school</li><li>Religious school (Darjah 1 - Darjah Khas)</li><li>Secondary school (SPM)</li><li>Diploma at UiTM</li></ol></section>
+</main>
+
+<!-- Lightbox (photo viewer) -->
+<div id="lb" role="dialog" aria-modal="true" aria-label="Enlarged photo"><button type="button" aria-label="Close">&times;</button><img src="" alt=""></div>
+
+<footer>
+<p>This website is the original work of Nurul Fitri Natasha Binti Abdul Aziz for IMD318, UiTM Segamat. All content is owned by the author.</p>
+<p>Created: 19 November 2026 | Last updated: 28 November 2026 | Contact: <a href="mailto:ashaaziz05@gmail.com">ashaaziz05@gmail.com</a></p>
+<p><a href="#top">Back to top</a></p>
+</footer>
+<script src="../js/script.js"></script>
+<script>
+/* Lightbox: click a photo to view it bigger */
+(function () {
+  var lb = document.getElementById('lb'), big = lb.querySelector('img');
+  function close() { lb.classList.remove('open'); big.src = ''; }
+  document.querySelectorAll('.pics a').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      big.src = a.getAttribute('href');
+      big.alt = a.querySelector('img').alt;
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', close);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
+</script>
+</body>
+</html>
